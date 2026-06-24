@@ -88,7 +88,7 @@ class IMAGEPASTE_OT_sequenceeditor_paste(bpy.types.Operator):
         clipboard.report.log(self)
         if clipboard.report.type != "INFO":
             return {"CANCELLED"}
-        sequences = context.scene.sequence_editor.sequences
+        sequences = context.scene.sequence_editor.strips
         current_frame = context.scene.frame_current
         for image in clipboard.images:
             image_strip = sequences.new_image(
